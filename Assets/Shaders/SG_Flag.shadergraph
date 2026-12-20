@@ -414,10 +414,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1596.800048828125,
-            "y": -180.80001831054688,
-            "width": 149.5999755859375,
-            "height": 33.60002136230469
+            "x": -1068.0,
+            "y": 30.399972915649415,
+            "width": 150.4000244140625,
+            "height": 33.59999084472656
         }
     },
     "m_Slots": [
@@ -661,10 +661,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -386.39996337890627,
-            "y": 286.4000244140625,
-            "width": 208.0,
-            "height": 430.39996337890627
+            "x": -323.20001220703127,
+            "y": 316.8000183105469,
+            "width": 207.99996948242188,
+            "height": 430.3999328613281
         }
     },
     "m_Slots": [
@@ -784,10 +784,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -671.2000122070313,
-            "y": -222.40000915527345,
-            "width": 208.00003051757813,
-            "height": 301.60003662109377
+            "x": -355.2000732421875,
+            "y": -94.4000473022461,
+            "width": 130.3999481201172,
+            "height": 117.60004425048828
         }
     },
     "m_Slots": [
@@ -807,7 +807,7 @@
         "x"
     ],
     "m_Precision": 0,
-    "m_PreviewExpanded": true,
+    "m_PreviewExpanded": false,
     "m_DismissedVersion": 0,
     "m_PreviewMode": 0,
     "m_CustomColors": {
@@ -923,10 +923,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -668.800048828125,
-            "y": 129.60000610351563,
-            "width": 208.00003051757813,
-            "height": 312.0000305175781
+            "x": -376.0000915527344,
+            "y": 73.59999084472656,
+            "width": 206.40008544921876,
+            "height": 127.99995422363281
         }
     },
     "m_Slots": [
@@ -938,7 +938,7 @@
         "location"
     ],
     "m_Precision": 1,
-    "m_PreviewExpanded": true,
+    "m_PreviewExpanded": false,
     "m_DismissedVersion": 0,
     "m_PreviewMode": 2,
     "m_CustomColors": {
@@ -1019,9 +1019,9 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1838.3997802734375,
-            "y": -436.79998779296877,
-            "width": 125.5999755859375,
+            "x": -1164.7999267578125,
+            "y": -143.99998474121095,
+            "width": 125.599853515625,
             "height": 117.5999755859375
         }
     },
@@ -1237,10 +1237,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -2003.999755859375,
-            "y": -478.3999938964844,
-            "width": 123.9998779296875,
-            "height": 172.79998779296876
+            "x": -1330.39990234375,
+            "y": -185.60000610351563,
+            "width": 124.0,
+            "height": 172.8000030517578
         }
     },
     "m_Slots": [
@@ -1346,10 +1346,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1921.6002197265625,
-            "y": -793.6000366210938,
-            "width": 208.0,
-            "height": 334.4000244140625
+            "x": -1175.9998779296875,
+            "y": -311.199951171875,
+            "width": 146.3997802734375,
+            "height": 150.39996337890626
         }
     },
     "m_Slots": [
@@ -1367,7 +1367,7 @@
         "value noise"
     ],
     "m_Precision": 0,
-    "m_PreviewExpanded": true,
+    "m_PreviewExpanded": false,
     "m_DismissedVersion": 0,
     "m_PreviewMode": 0,
     "m_CustomColors": {
@@ -1412,10 +1412,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1197.6002197265625,
-            "y": -309.5999755859375,
-            "width": 208.00018310546876,
-            "height": 301.60003662109377
+            "x": -673.599853515625,
+            "y": -125.59998321533203,
+            "width": 125.5999755859375,
+            "height": 117.60004425048828
         }
     },
     "m_Slots": [
@@ -1435,7 +1435,7 @@
         "x"
     ],
     "m_Precision": 0,
-    "m_PreviewExpanded": true,
+    "m_PreviewExpanded": false,
     "m_DismissedVersion": 0,
     "m_PreviewMode": 0,
     "m_CustomColors": {
@@ -1635,10 +1635,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1432.8001708984375,
-            "y": -543.2000732421875,
-            "width": 208.0001220703125,
-            "height": 334.4000244140625
+            "x": -862.3999633789063,
+            "y": -145.60000610351563,
+            "width": 146.4000244140625,
+            "height": 150.39999389648438
         }
     },
     "m_Slots": [
@@ -1656,7 +1656,7 @@
         "value noise"
     ],
     "m_Precision": 0,
-    "m_PreviewExpanded": true,
+    "m_PreviewExpanded": false,
     "m_DismissedVersion": 0,
     "m_PreviewMode": 0,
     "m_CustomColors": {
@@ -1769,10 +1769,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1966.39990234375,
-            "y": -265.60003662109377,
+            "x": -1307.199951171875,
+            "y": 15.199981689453125,
             "width": 109.5999755859375,
-            "height": 33.60002136230469
+            "height": 33.5999870300293
         }
     },
     "m_Slots": [
@@ -1843,10 +1843,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -399.199951171875,
-            "y": -73.60001373291016,
-            "width": 207.99996948242188,
-            "height": 301.6000061035156
+            "x": -191.20001220703126,
+            "y": -91.9999771118164,
+            "width": 130.39993286132813,
+            "height": 117.59994506835938
         }
     },
     "m_Slots": [
@@ -1866,7 +1866,7 @@
         "plus"
     ],
     "m_Precision": 0,
-    "m_PreviewExpanded": true,
+    "m_PreviewExpanded": false,
     "m_DismissedVersion": 0,
     "m_PreviewMode": 0,
     "m_CustomColors": {
@@ -1927,10 +1927,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -941.6000366210938,
-            "y": 56.000022888183597,
-            "width": 208.0,
-            "height": 312.0000305175781
+            "x": -629.5999755859375,
+            "y": 204.00001525878907,
+            "width": 206.39990234375,
+            "height": 127.99995422363281
         }
     },
     "m_Slots": [
@@ -1942,7 +1942,7 @@
         "surface direction"
     ],
     "m_Precision": 0,
-    "m_PreviewExpanded": true,
+    "m_PreviewExpanded": false,
     "m_DismissedVersion": 0,
     "m_PreviewMode": 2,
     "m_CustomColors": {
@@ -2034,10 +2034,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1430.39990234375,
-            "y": -184.7999725341797,
-            "width": 207.9998779296875,
-            "height": 430.3999328613281
+            "x": -901.5999145507813,
+            "y": 26.39999008178711,
+            "width": 207.99993896484376,
+            "height": 430.3999938964844
         }
     },
     "m_Slots": [
@@ -2111,10 +2111,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1076.0,
-            "y": 0.7999654412269592,
-            "width": 119.9998779296875,
-            "height": 33.60002517700195
+            "x": -653.6000366210938,
+            "y": 163.1999969482422,
+            "width": 120.800048828125,
+            "height": 33.60002136230469
         }
     },
     "m_Slots": [
@@ -2658,10 +2658,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -940.7999877929688,
-            "y": -260.0,
-            "width": 208.0,
-            "height": 301.5999755859375
+            "x": -518.3999633789063,
+            "y": -97.59996795654297,
+            "width": 125.60000610351563,
+            "height": 117.59994506835938
         }
     },
     "m_Slots": [
@@ -2681,7 +2681,7 @@
         "x"
     ],
     "m_Precision": 0,
-    "m_PreviewExpanded": true,
+    "m_PreviewExpanded": false,
     "m_DismissedVersion": 0,
     "m_PreviewMode": 0,
     "m_CustomColors": {
@@ -3058,10 +3058,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1677.6002197265625,
-            "y": -692.7999267578125,
-            "width": 208.0001220703125,
-            "height": 301.5999755859375
+            "x": -1011.1998901367188,
+            "y": -147.19998168945313,
+            "width": 125.59991455078125,
+            "height": 117.59996795654297
         }
     },
     "m_Slots": [
@@ -3081,7 +3081,7 @@
         "plus"
     ],
     "m_Precision": 0,
-    "m_PreviewExpanded": true,
+    "m_PreviewExpanded": false,
     "m_DismissedVersion": 0,
     "m_PreviewMode": 0,
     "m_CustomColors": {
